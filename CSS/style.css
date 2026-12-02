@@ -1,0 +1,24 @@
+body { 
+    background-color: #080808
+}
+
+h1 {
+    color: #A99B82;
+}
+
+hr {
+    color: #A99B82;
+}
+
+.logo{
+width: 150px;
+border-radius: 25px;
+
+}
+
+.card1 {
+    margin: 25px 500px 0px 500px;
+    padding: 25px 300px 0px 300px; 
+    color: #A99B82;
+
+}
