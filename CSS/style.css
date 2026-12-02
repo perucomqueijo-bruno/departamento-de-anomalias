@@ -12,13 +12,14 @@ hr {
 
 .logo{
 width: 150px;
+height: auto;
 border-radius: 25px;
 
 }
 
 .card1 {
-    margin: 25px 500px 0px 500px;
-    padding: 25px 300px 0px 300px; 
+    margin: 25px 400px 0px 400px;
+    padding:25px 400px 0px 400px;
     color: #A99B82;
-
+    text-align: center;
 }
